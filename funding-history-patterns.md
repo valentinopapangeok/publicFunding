@@ -1,6 +1,6 @@
 # Funding History Patterns
 
-Generated: 2026-12-06 15:19
+Generated: 2026-12-07 18:32
 
 This report uses the accumulated Geo-K monitor history. Opening/deadline statistics are only computed when a source exposes those dates.
 
@@ -12,8 +12,8 @@ This report uses the accumulated Geo-K monitor history. Opening/deadline statist
 | ASI | 4 | 0 | 0 |  |  |  | Oct (2), Sep (1), Nov (1) | Sep (2), Oct (2) | needs more history |
 | ECMWF Copernicus | 6 | 0 | 6 | 65d | 42-91d | Jul (3), Sep (2), Jun (1) | Sep (3), Nov (2), Oct (1) | Sep (6) | medium-window |
 | ESA Business Applications | 3 | 2 | 0 |  |  | Dec (1), Mar (1) |  | Sep (3) | rolling/no fixed deadline |
-| ESA GSTP | 68 | 3 | 0 |  |  |  | Nov (40), Oct (4), Dec (1) | Sep (31), Oct (21), Nov (16) | needs more history |
-| ESA OSIP | 240 | 10 | 0 |  |  |  | Sep (29), Jan (24), Nov (19), Oct (12), Dec (7) | Sep (121), Oct (67), Nov (52) | needs more history |
+| ESA GSTP | 68 | 0 | 0 |  |  |  | Nov (40), Oct (4), Dec (1) | Sep (31), Oct (21), Nov (16) | needs more history |
+| ESA OSIP | 240 | 2 | 0 |  |  |  | Sep (29), Jan (24), Nov (19), Oct (12), Dec (7) | Sep (121), Oct (67), Nov (52) | needs more history |
 | ESA-star | 73 | 41 | 44 | 52d | 14-1510d | Sep (14), Jul (10), Nov (9), Oct (4), May (3) | Oct (12), Sep (10), Nov (9), Dec (8), Jan (5) | Sep (37), Nov (20), Oct (11), Dec (5) | medium-window |
 | EU Funding & Tenders | 43 | 16 | 43 | 153d | 60-231d | Apr (11), Oct (9), May (8), Nov (6), Feb (4) | Sep (19), Jan (7), Nov (5), Mar (5), Feb (4) | Sep (27), Oct (9), Nov (6), Dec (1) | long-window |
 | Erasmus+ | 14 | 13 | 14 | 69d | 68-97d | Dec (11), Nov (3) | Feb (8), Mar (6) | Dec (11), Nov (3) | medium-window |
