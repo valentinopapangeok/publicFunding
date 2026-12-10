@@ -1,6 +1,6 @@
 # Funding History Patterns
 
-Generated: 2026-12-09 20:03
+Generated: 2026-12-10 22:02
 
 This report uses the accumulated Geo-K monitor history. Opening/deadline statistics are only computed when a source exposes those dates.
 
@@ -21,7 +21,7 @@ This report uses the accumulated Geo-K monitor history. Opening/deadline statist
 | Lazio Innova | 6 | 6 | 1 | 680d | 680-680d | Nov (2) | Oct (1) | Nov (6) | very long or rolling |
 | Local innovation contests | 1 | 0 | 0 |  |  |  | Sep (1) | Sep (1) | needs more history |
 | MIMIT / Invitalia | 2 | 2 | 0 |  |  | Oct (1) |  | Sep (2) | rolling/no fixed deadline |
-| PID / Camere di Commercio | 12 | 4 | 0 |  |  |  |  | Sep (5), Oct (5), Nov (2) | rolling/no fixed deadline |
+| PID / Camere di Commercio | 12 | 5 | 0 |  |  |  |  | Sep (5), Oct (5), Nov (2) | rolling/no fixed deadline |
 
 ## Window Buckets
 
