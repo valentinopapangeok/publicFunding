@@ -1,6 +1,6 @@
 # Funding History Patterns
 
-Generated: 2026-12-28 15:39
+Generated: 2026-12-29 14:37
 
 This report uses the accumulated Geo-K monitor history. Opening/deadline statistics are only computed when a source exposes those dates.
 
